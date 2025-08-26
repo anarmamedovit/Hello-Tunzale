@@ -1,0 +1,21 @@
+h1 {
+    font-size: 50px;
+    color: blue;
+}
+p {
+    font-size: 25px;
+    color: #e2402b;
+    margin-bottom: 50px;
+}
+a {
+    font-size: 30px;
+    color: brown;
+    margin-top: 150px;
+    margin-bottom: 100px;
+}
+img {
+    margin-bottom: 50px;
+}
+button {
+    margin-top: 50px;
+}
